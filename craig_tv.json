@@ -1,5 +1,5 @@
 {
-    "url": "https://apps.rmhedge.com/apps_status#dark=true&rotate=%7B\"when\"%3A%7B\"secs\"%3A10%2C\"nanos\"%3A0%7D%2C\"routes\"%3A%5B\"%2Fapps_status%23\"%2C\"%2Fcompany_message_board%23\"%2C\"%2Ftrain_status%23\"%5D%2C\"index\"%3A0%7D",
+    "url": "https://apps.rmhedge.com/apps_status#dark=true&rotate=%7B\"when\"%3A%7B\"secs\"%3A59%2C\"nanos\"%3A0%7D%2C\"routes\"%3A%5B\"%2Fapps_status%23\"%2C\"%2Fcompany_message_board%23\"%2C\"%2Ftrain_status%23\"%5D%2C\"index\"%3A0%7D",
     "reload": 600000,
     "onLoad": "document.querySelector('meta[name=viewport]').setAttribute('content', 'width=device-width, initial-scale=0.525');"
 }
